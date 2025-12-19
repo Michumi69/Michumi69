@@ -1,0 +1,44 @@
+body {
+    background-color: #e8f0f2;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    background-color: #fff4b3;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+
+h3 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select {
+    width: 100%;
+}
+
+button {
+    width: 100%;
+    background-color: #f1c40f;
+    margin-top: 15px;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+}
+
+#salida {
+    background: white;
+    margin-top: 10px;
+    padding: 10px;
+    min-height: 20px;
+}
